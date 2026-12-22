@@ -11,14 +11,14 @@ STAGES=[
 def check(file,record):
     if file.stat().st_size!=record['bytes'] or hashlib.sha256(file.read_bytes()).hexdigest()!=record['sha256']:
         raise ValueError(f'Input verification failed for {file.name}')
-def prepare(online):
-    manifest=json.loads((ROOT/'configs/inputs.json').read_text('utf8'))
+def prepare(online, manifest_path='configs/inputs.json'):
+    manifest=json.loads((ROOT/manifest_path).read_text('utf8'))
     for name,spec in manifest.items():
         file=(ROOT/name).resolve()
         if ROOT not in file.parents or file.relative_to(ROOT).parts[0] not in ('data','models'):
             raise ValueError(name)
         if not file.is_file():
-            if not online:raise FileNotFoundError(f'{name}: run python reproduce.py fetch first')
+            if not online:raise FileNotFoundError(f'{name}: fetch inputs for {manifest_path} first')
             import requests
             if not spec['url'].startswith('https://huggingface.co/'):raise ValueError(name)
             file.parent.mkdir(parents=True,exist_ok=True)

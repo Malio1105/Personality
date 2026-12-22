@@ -1,0 +1,12 @@
+{
+  "papers/PersonalizeRisk.pdf": {
+    "url": "https://discovery.ucl.ac.uk/id/eprint/1401364/1/rec081-zhang_ucl.pdf",
+    "sha256": "c015a734973f568891d84d3853dd7abd6ccbb7a82d76867f6c63645a681d1956",
+    "bytes": 962030
+  },
+  "papers/PersonalizedEval.pdf": {
+    "url": "https://arxiv.org/pdf/2310.11593",
+    "sha256": "b212ec2c99efadb42f80385f5e05a24dad3b5dbfc92409f8bed17fcbdc325e7c",
+    "bytes": 1619069
+  }
+}

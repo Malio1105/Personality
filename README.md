@@ -2,11 +2,30 @@
 
 **一项关于个性化搜索与重复候选的离线实验** · APeB 合成代理任务 · 本机 CPU · 阶段研究归档
 
-[研究过程](docs/研究过程.md) · [方法与复现](docs/方法与复现.md) · [24 篇文献](docs/参考文献.md) · [冻结协议](reports/14-独立验证前冻结协议.md) · [结果数据](evidence/)
+[研究过程](docs/研究过程.md) · [方法与复现](docs/方法与复现.md) · [26 篇文献](docs/参考文献.md) · [新三桶复验](docs/同查询复验.md) · [结果数据](evidence/)
 
 当用户搜索“适合通勤的背包”时，历史记录也许能说明他喜欢背包。但如果候选全是背包，这些记录还足以区分他最终会选哪一款吗？本项目比较同一批商品在**看历史**和**不看历史**时的排序，并检查重复展示商品会不会改变我们对历史价值的判断。
 
-**在这批数据和这套轻量模型上，没有观察到稳定的历史收益。** 534 条新分桶记录中，使用历史后，原来排错的有 15 条被纠正，原来排对的有 20 条变错。加展示前缀的副本能让无历史模型约 15% 的榜首发生变化，两个模型之间的命中率差却只移动了 **+0.27 个百分点**。下文给出不确定性及判断依据。
+**历史能帮助辨认哪一组商品属于当前记录，但能否选对其中某件商品仍不确定。** 我们分两阶段检验了这两种能力。第二阶段在取新样本之前固定了检验规则，沿用同一个合成基准。
+
+## 最新结果 · 相同查询下交换历史
+
+在新三桶中找到 76 组相同查询，共 183 条不同历史。用每件商品与历史标题的最大余弦作为匹配分数，比较原配和同查询内的错配。每组等权。
+
+|事前检验的量|探索 33 组|复验 76 组，估计与 95% 区间|判断|
+|---|---:|---:|---|
+|整组商品平均分差|+0.02769|+0.02751 [+0.01868, +0.03689]|正方向复现|
+|标注商品相对其他商品的分数间隔差|−0.02359|+0.01734 [−0.00016, +0.03623]|负方向未复现|
+
+去掉标注商品后，原配历史与其余商品仍更接近。在全部 **1,360 条**隔离合格的新记录上，完整历史模型命中 257 条，无历史模型命中 249 条，净差 **+0.59 个百分点**，95% 区间 [−0.82, +2.01]。两个模型的差距尚不能支持稳定增益。最后四桶保持封存。
+
+[复验流程与限制](docs/同查询复验.md) · [事前协议](reports/29-模型冻结与同查询独立复验协议.md) · [完整结果](reports/31-新桶结果与表面重合排查.md) · [统计 JSON](evidence/replication.json)
+
+> **Replication.** Among 76 groups with identical normalized queries, correctly paired histories scored higher against the entire candidate pool. The previously observed negative target-margin contrast changed sign and failed to replicate. On 1,360 eligible lists, the full-history ranker gained 0.59 percentage points in Hit@1 (95% interval −0.82 to +2.01).
+
+## 第一阶段 · 重复展示会改变对历史收益的估计吗？
+
+在最初 534 条验证记录中，使用历史后，原来排错的有 15 条被纠正，原来排对的有 20 条变错。加展示前缀的副本能让无历史模型约 15% 的榜首发生变化，两个模型之间的命中率差却只移动了 **+0.27 个百分点**。此阶段用查询选择三条历史，与后续完整历史模型分开报告。
 
 > **English abstract.** We compare listwise rankers with and without history on a held-out portion of the public APeB synthetic benchmark. History changed Hit@1 by −0.94 percentage points across 534 lists. On 511 duplicate-free lists, adding a context-only title variant shifted that gap by +0.27 points (95% cluster bootstrap interval −0.47 to +1.04). Frequent top-rank changes alone provide little evidence of a change in personalization benefit.
 
@@ -56,7 +75,7 @@ HIST 相对 SET 的第一名命中率差为 **−0.94 个百分点**，95% 区�
 |换成另一条记录的历史会怎样？|同桶异组错配使 28.34% 的第一名改变。原配 19.48%，错配平均 20.22%。|[历史错配](reports/22-错配扩展验证.md)|
 |历史究竟包含哪种信息？|相对相似查询的错配历史，原配全部历史对整组商品的平均相似度高 0.0328。标注商品对其他商品的两两胜率仅高 0.54 个百分点，区间跨零。|[信号诊断](reports/24-历史可分性与阶段结论.md)|
 
-这些诊断重复使用同一验证集。它们能帮助理解结果，不能充当新的独立验证。本阶段停止扩大当前公式的训练。剩余七个分桶未用于本项目。没有真人行为干预、线上收益评估或跨基准结论。
+这些诊断重复使用第一阶段验证集。它们能帮助理解结果，不能充当新的独立验证。第一阶段未用的七桶中，第二阶段按顺序取三桶复验，剩余四桶未读取。没有真人行为干预、线上收益评估或跨基准结论。
 
 ## 复现
 
@@ -75,9 +94,12 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -B -X utf8 reproduce.py fetch
 .\.venv\Scripts\python.exe -B -X utf8 reproduce.py run
+.\.venv\Scripts\python.exe -B -X utf8 compare.py
+.\.venv\Scripts\python.exe -B -X utf8 replication.py fetch
+.\.venv\Scripts\python.exe -B -X utf8 replication.py run
 ```
 
-`run` 将自动运行结果测试，已有 `results/` 时拒绝重跑。已有完整结果时可用 `python -B -X utf8 reproduce.py test` 在同一环境复核。详见[输入校验、执行顺序与排错](docs/方法与复现.md)。
+第一阶段拒绝覆盖 `results/`，第二阶段复用第一阶段输出并拒绝覆盖 `results/r5/`。有完整结果时可分别执行 `python -B -X utf8 reproduce.py test` 和 `python -B -X utf8 replication.py test`。详见[第一阶段复现](docs/方法与复现.md)及[第二阶段复现](docs/同查询复验.md)。
 
 ## 材料与使用边界
 
