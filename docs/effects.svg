@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="344" viewBox="0 0 1090 344" role="img" aria-labelledby="title description">
+<title id="title">历史命中净差与副本引起的偏移</title>
+<desc id="description">开发集净差正零点七三，验证集负零点九四，展示前缀引起偏移正零点二七，单位为百分点。三个区间都覆盖零。</desc>
+<rect width="1090" height="344" rx="14" fill="#f5f8fc"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#132f4c" font-size="18">
+<text x="26" y="39" font-size="23" font-weight="700">历史对第一名命中率的影响</text>
+<text x="1060" y="38" text-anchor="end">估计值与 95% 区间（百分点）</text>
+<rect x="14" y="211" width="1062" height="71" rx="10" fill="#ddf3ef"/>
+<path d="M276 64V288" stroke="#c5d3df" stroke-width="1"/><text x="276" y="315" text-anchor="middle" fill="#42576b">-4</text>
+<path d="M341 64V288" stroke="#c5d3df" stroke-width="1"/><text x="341" y="315" text-anchor="middle" fill="#42576b">-3</text>
+<path d="M406 64V288" stroke="#c5d3df" stroke-width="1"/><text x="406" y="315" text-anchor="middle" fill="#42576b">-2</text>
+<path d="M471 64V288" stroke="#c5d3df" stroke-width="1"/><text x="471" y="315" text-anchor="middle" fill="#42576b">-1</text>
+<path d="M536 64V288" stroke="#374d64" stroke-width="2"/><text x="536" y="315" text-anchor="middle" fill="#42576b">0</text>
+<path d="M601 64V288" stroke="#c5d3df" stroke-width="1"/><text x="601" y="315" text-anchor="middle" fill="#42576b">+1</text>
+<path d="M666 64V288" stroke="#c5d3df" stroke-width="1"/><text x="666" y="315" text-anchor="middle" fill="#42576b">+2</text>
+<path d="M731 64V288" stroke="#c5d3df" stroke-width="1"/><text x="731" y="315" text-anchor="middle" fill="#42576b">+3</text>
+<path d="M796 64V288" stroke="#c5d3df" stroke-width="1"/><text x="796" y="315" text-anchor="middle" fill="#42576b">+4</text>
+<g transform="translate(0 98)">
+<text x="28" y="-3" font-weight="700">开发集五折 · 274 条</text><text x="28" y="21" font-size="16" fill="#405870">HIST − SET</text>
+<path d="M392.35 0H775.2M392.35 -9v18M775.2 -9v18" stroke="#2159a1" stroke-width="4"/>
+<circle cx="583.45" cy="0" r="9" stroke="#fff" stroke-width="2" fill="#2159a1"/>
+<text x="1062" y="7" text-anchor="end" fill="#2159a1" font-weight="600">+0.73  [−2.21, +3.68]</text></g>
+<g transform="translate(0 172)">
+<text x="28" y="-3" font-weight="700">新分桶 · 534 条</text><text x="28" y="21" font-size="16" fill="#405870">HIST − SET</text>
+<path d="M333.85 0H610.75M333.85 -9v18M610.75 -9v18" stroke="#2159a1" stroke-width="4"/>
+<circle cx="474.9" cy="0" r="9" stroke="#fff" stroke-width="2" fill="#2159a1"/>
+<text x="1062" y="7" text-anchor="end" fill="#2159a1" font-weight="600">−0.94  [−3.11, +1.15]</text></g>
+<g transform="translate(0 246)">
+<text x="28" y="-3" font-weight="700">主终点 · 511 条</text><text x="28" y="21" font-size="16" fill="#405870">加前缀后净差的变化</text>
+<path d="M505.45 0H603.6M505.45 -9v18M603.6 -9v18" stroke="#006a60" stroke-width="4"/>
+<circle cx="553.55" cy="0" r="9" stroke="#fff" stroke-width="2" fill="#006a60"/>
+<text x="1062" y="7" text-anchor="end" fill="#006a60" font-weight="600">+0.27  [−0.47, +1.04]</text></g>
+</g></svg>

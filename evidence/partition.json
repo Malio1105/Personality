@@ -1,0 +1,21 @@
+{
+  "total": 578,
+  "excluded": 44,
+  "eligible": 534,
+  "groups": 498,
+  "direct": {
+    "query": 44
+  },
+  "indirect": 0,
+  "shared": 76,
+  "blank": 0,
+  "duplicates": 23,
+  "clean": 511,
+  "buckets": {
+    "1101_1105": 83,
+    "1106_1110": 139,
+    "1116_1120": 64,
+    "1121_1125": 248
+  },
+  "candidates": 7917
+}

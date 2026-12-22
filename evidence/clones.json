@@ -1,0 +1,96 @@
+{
+  "group": {
+    "Q": {
+      "n": 252,
+      "any_change": 0,
+      "uniform": 0.0,
+      "q2_change": 0,
+      "trials": 3520,
+      "switches": 0,
+      "to_copy": 0
+    },
+    "SET": {
+      "n": 252,
+      "any_change": 197,
+      "uniform": 0.1765539648393517,
+      "q2_change": 158,
+      "trials": 3520,
+      "switches": 592,
+      "to_copy": 590
+    },
+    "HIST": {
+      "n": 252,
+      "any_change": 185,
+      "uniform": 0.15591744496554616,
+      "q2_change": 128,
+      "trials": 3520,
+      "switches": 514,
+      "to_copy": 508
+    },
+    "DIFF": {
+      "n": 252,
+      "any_change": 183,
+      "uniform": 0.14850207466132817,
+      "q2_change": 127,
+      "trials": 3520,
+      "switches": 503,
+      "to_copy": 494
+    },
+    "ACT": {
+      "n": 252,
+      "any_change": 190,
+      "uniform": 0.1590755337439357,
+      "q2_change": 132,
+      "trials": 3520,
+      "switches": 524,
+      "to_copy": 521
+    }
+  },
+  "bucket": {
+    "Q": {
+      "n": 252,
+      "any_change": 0,
+      "uniform": 0.0,
+      "q2_change": 0,
+      "trials": 3520,
+      "switches": 0,
+      "to_copy": 0
+    },
+    "SET": {
+      "n": 252,
+      "any_change": 195,
+      "uniform": 0.17211848973420674,
+      "q2_change": 156,
+      "trials": 3520,
+      "switches": 578,
+      "to_copy": 578
+    },
+    "HIST": {
+      "n": 252,
+      "any_change": 182,
+      "uniform": 0.1599379531975877,
+      "q2_change": 126,
+      "trials": 3520,
+      "switches": 536,
+      "to_copy": 526
+    },
+    "DIFF": {
+      "n": 252,
+      "any_change": 184,
+      "uniform": 0.1494743706880662,
+      "q2_change": 126,
+      "trials": 3520,
+      "switches": 496,
+      "to_copy": 492
+    },
+    "ACT": {
+      "n": 252,
+      "any_change": 182,
+      "uniform": 0.15547960957101098,
+      "q2_change": 125,
+      "trials": 3520,
+      "switches": 517,
+      "to_copy": 515
+    }
+  }
+}

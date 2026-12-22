@@ -1,0 +1,122 @@
+{
+  "papers/APeB.pdf": {
+    "url": "https://aclanthology.org/2026.findings-emnlp.315.pdf",
+    "sha256": "67c4ef16b7f93ca279ce821881852a24927844eb467546a80da4fe484f4d7ec2",
+    "bytes": 9863897
+  },
+  "papers/PURPLE.pdf": {
+    "url": "https://aclanthology.org/2026.acl-long.1467.pdf",
+    "sha256": "5ff1e7d34ac42fb3bb2a3518a3e3abab3f8cce8b9be5221276ea7c8fb3880789",
+    "bytes": 2907844
+  },
+  "papers/LaMP.pdf": {
+    "url": "https://aclanthology.org/2024.acl-long.399.pdf",
+    "sha256": "a3d49dd3e98a6491550a6751b8bf44d0ff3c966a1a1f44f3ea13a2491b646dd7",
+    "bytes": 918378
+  },
+  "papers/PrefEval.pdf": {
+    "url": "https://arxiv.org/pdf/2502.09597",
+    "sha256": "b97a81cc6a4263d1cfe9c2aca3b7910ac86d422a294f0ff43f2a3f8bde740c3b",
+    "bytes": 1650082
+  },
+  "papers/LongMemEval.pdf": {
+    "url": "https://arxiv.org/pdf/2410.10813",
+    "sha256": "05c5d055201466a241a56e082cdd02d39ad566fa04b3804891983e4e069a3fda",
+    "bytes": 749169
+  },
+  "papers/Search-R1.pdf": {
+    "url": "https://arxiv.org/pdf/2503.09516",
+    "sha256": "a810a403eba644804c902b5cb8a105e812cd3b204648a01b7ed56f2864868927",
+    "bytes": 640404
+  },
+  "papers/MIR.pdf": {
+    "url": "https://arxiv.org/pdf/2204.09370",
+    "sha256": "7afab038b6eeb4726c854854951677571ece0762076d2401898f18c1c9480ff3",
+    "bytes": 990475
+  },
+  "papers/MemRerank.pdf": {
+    "url": "https://arxiv.org/pdf/2603.29247",
+    "sha256": "5ec12e1a7d7886d44d00d32f0baf29c509eb5f20769c7a83cf1d5ae3a5da531a",
+    "bytes": 560707
+  },
+  "papers/QueryCandidate.pdf": {
+    "url": "https://arxiv.org/pdf/2611.11675",
+    "sha256": "d7ff7338ab3984b77a4eaef76fc61078026ca15ecc4c992067d08fea3f76d750",
+    "bytes": 604786
+  },
+  "papers/TRACE.pdf": {
+    "url": "https://arxiv.org/pdf/2608.08446",
+    "sha256": "5431138583c2b4a176d0057c005c7fe6d1c7ded4224b29ce0ab4e728eaaf3c74",
+    "bytes": 2502854
+  },
+  "papers/DIN.pdf": {
+    "url": "https://arxiv.org/pdf/1706.06978",
+    "sha256": "cffecc508d1181aa3df58e08450c6f3144b52ddbf2e8a32dd29f5626c4ce5027",
+    "bytes": 8105953
+  },
+  "papers/BenchPreS.pdf": {
+    "url": "https://aclanthology.org/2026.emnlp-main.1040.pdf",
+    "sha256": "bfc7eab8fa5e621112fb154486817c55f8296a635980038ad795460a72e35841",
+    "bytes": 3049668
+  },
+  "papers/RealPref.pdf": {
+    "url": "https://aclanthology.org/2026.findings-emnlp.2378.pdf",
+    "sha256": "8d1df64e5e0a0c3c5cc60df5461a3edf1238200a78fa4d13749ff9b03d1be3d6",
+    "bytes": 4083659
+  },
+  "papers/ElicitBench.pdf": {
+    "url": "https://aclanthology.org/2026.aacl-long.174.pdf",
+    "sha256": "7f47cf64192089adb3c07bf8dd6e04a6a20f74430c2661f3b584e8eb7fc7d22b",
+    "bytes": 476982
+  },
+  "papers/LessIsPersonal.pdf": {
+    "url": "https://arxiv.org/pdf/2609.08180",
+    "sha256": "3c94a504ee294331a21117825fdb8a37655b6f9ce80f967f8e87055746080d35",
+    "bytes": 1480488
+  },
+  "papers/ChoiceConfounding.pdf": {
+    "url": "https://arxiv.org/pdf/2105.07959",
+    "sha256": "e20f20a2f2a9c3252a8f85c8bed387f386b159678ec43d549efedd6540ccca8e",
+    "bytes": 2577265
+  },
+  "papers/CDM.pdf": {
+    "url": "https://arxiv.org/pdf/1902.03266",
+    "sha256": "233f7c75e59df02fc89e4478c4855d12b34c108cd385228c68f425fdf804cace",
+    "bytes": 1025318
+  },
+  "papers/ItemDuplication.pdf": {
+    "url": "https://arxiv.org/pdf/2110.15683",
+    "sha256": "5d29773383ffc20389868248fb32b058d7139fcb572b092e04832d2ab3580071",
+    "bytes": 925393
+  },
+  "papers/FeatureContext.pdf": {
+    "url": "https://arxiv.org/pdf/2009.03417",
+    "sha256": "18deb46f5c86dc0dc9dc0dc7d8cd49e388a51f3f6405cc9e1f9114eed1ead61a",
+    "bytes": 1434289
+  },
+  "papers/CloneHeads.pdf": {
+    "url": "https://arxiv.org/pdf/2611.39947",
+    "sha256": "a1ca8bf31f25c4cd2861f04403c3cef6b39ce30d2e23f2087fd373febbec0447",
+    "bytes": 825421
+  },
+  "papers/Expansion.pdf": {
+    "url": "https://arxiv.org/pdf/2612.18476",
+    "sha256": "dd5248838ac94ead95eb94f4a83f8e4cff7d737499e40613ade63901d0a08974",
+    "bytes": 959878
+  },
+  "papers/OnePass.pdf": {
+    "url": "https://arxiv.org/pdf/2604.27599",
+    "sha256": "ee55902e8fe8d0091a37297f1b5889e97bbc5c9e7da092b41e9837078dae9b7c",
+    "bytes": 1573854
+  },
+  "papers/FoundMiddle.pdf": {
+    "url": "https://arxiv.org/pdf/2310.07712",
+    "sha256": "205a8719eb852f30ee76f0df51bf2d390876bc5f2b19a5fc904aab35ba71cc44",
+    "bytes": 1234619
+  },
+  "papers/Calibrated.pdf": {
+    "url": "https://arxiv.org/pdf/2411.04602",
+    "sha256": "6fd68f74bc630ab755315d2f96a1e425037f371d4a21f06dc4100af9414861e2",
+    "bytes": 1206150
+  }
+}
