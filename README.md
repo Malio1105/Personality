@@ -2,6 +2,8 @@
 
 ## 近期进展 · 交换历史能帮我们选对模型吗？
 
+[理论推广与实际选模结果](selection_audit/ENVELOPE.md) · [验证代码](selection_audit/test_envelope.py)。把假设放宽到效用增量有上下界，仍可求出相同的最优值。实际内部选择后，随机策略在新用户上的表现没有稳定超过确定性策略。
+
 **方法进展**　[单调差条件下的随机最小遗憾定理与反例](selection_audit/THEORY.md) · [求解代码](selection_audit/regret.py) · [枚举复核](selection_audit/test_regret.py)。在文中条件下，即使每个题对的评价目标可以独立变化，也存在最多混合两个权重的最优策略。结论限于给定效用表，尚未确立文献首创性。
 
 [Jester 固定策略迁移与 CPU 复现](selection_audit/) · [重训与统计代码](selection_audit/replay.py)
