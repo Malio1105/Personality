@@ -2,15 +2,18 @@
 
 ## 近期进展 · 交换历史能帮我们选对模型吗？
 
-[排他交换与有限样本修正](selection_audit/EXCLUSION.md) · [小规模 LP 核验](selection_audit/exclusion.py)。从供体选择规则出发，给出效用差单调的条件、最坏缺陷和零缺陷修正的唯一性证明。
-
-[理论推广与实际选模结果](selection_audit/ENVELOPE.md) · [验证代码](selection_audit/test_envelope.py)。把假设放宽到效用增量有上下界，仍可求出相同的最优值。实际内部选择后，随机策略在新用户上的表现没有稳定超过确定性策略。
-
-**方法进展**　[单调差条件下的随机最小遗憾定理与反例](selection_audit/THEORY.md) · [求解代码](selection_audit/regret.py) · [枚举复核](selection_audit/test_regret.py)。在文中条件下，即使每个题对的评价目标可以独立变化，也存在最多混合两个权重的最优策略。结论限于给定效用表，尚未确立文献首创性。
+**换掉用户历史后，模型掉分更多，是否说明它预测得更准？** 在 Jester 第二分片的 23,494 名合格用户中，两种选模标准给出了相反的答案。按交换差选出的模型 A 在这项指标上领先 2.077 个百分点，按原配准确率选出的模型 B 预测更准，领先 1.735 个百分点。只看每对候选中偏好较少人选择的那一项时，A 又占优。
 
 [Jester 固定策略迁移与 CPU 复现](selection_audit/) · [重训与统计代码](selection_audit/replay.py)
 
-在 23,494 名合格用户上，按交换差选出的模型在这项指标上领先 2.077 个百分点，但按原配准确率选出的模型预测更准，领先 1.735 个百分点。偏好较少人选择的选项时，前一个模型又占优。两种评价关心的人群权重不同。此处使用真实评分，与下方的合成商品实验分开解读。
+|研究问题|主要发现|复现入口|
+|---|---|---|
+|[不知道该给两种偏好方向多少权重，怎么选模型？](selection_audit/THEORY.md)|在单调差条件下，只需两个情景即可求最优值，最多混合两个动作。|[求解器](selection_audit/regret.py)|
+|[最优值能否推广到实际选模？](selection_audit/ENVELOPE.md)|放宽效用增量限制后仍有理论保证。内部选模后，随机策略未稳定胜过确定性策略。|[风险核验](selection_audit/envelope.py)|
+|[换人时排除自己有什么影响？](selection_audit/EXCLUSION.md)|对偶数人和给定的设计类别，零缺陷修正具有唯一性。|[线性规划](selection_audit/exclusion.py)|
+|[列表排序不满足单调条件怎么办？](selection_audit/REPAIR.md)|按每份历史的最大回撤做有界修正，回到原始效用表核算风险。|[修正程序](selection_audit/repair.py)|
+
+以上为进行中的研究，理论优先权尚待核实。固定策略的迁移检验、事后方法分析与下方合成商品实验分别解释。用 NumPy、SciPy 在仓库根目录运行 `python -B -m unittest discover -s selection_audit -q` 即可复核合成测试。
 
 ## 早期研究 · 商品重排中，历史记录能帮我们选对商品吗？
 
