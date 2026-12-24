@@ -22,7 +22,13 @@ Put b_i = max_h D_hi. Define H = D and L_ij = b_i−D_ji. Then for every compati
 
 Minimizing the two displays over π gives the smallest and largest possible optimal values. Intermediate values are attainable too. Take all pairwise combinations (1−t)l + th of a row l of L and a row h of H, for one common t in [0,1]. The summary stays D and both the risk of a fixed policy and the game value are continuous in t. The two intervals are individually sharp. This does not assert joint attainability of arbitrary pairs of values.
 
-**Sharp ratio.** Append H to L. This leaves every pairwise maximum unchanged. The [k-scenario bound](MULTIPLE.md) applied with k=n gives V_H ≤ (n−1)V_L for n≥2. For D with zero diagonal and unit off-diagonal entries, L is the identity and H its complement. The uniform policy optimizes both, with values 1/n and 1−1/n. The loss ratio can thus be large while the selected policy remains exactly optimal.
+**Sharp pointwise ratio.** For every π and n≥2,
+
+    R_H(π) ≤ Σ_j π_j b_j − min_j π_j b_j ≤ min(n−1, |supp π|) R_L(π).
+
+Indeed, comparator h contributes zero in column h and at most b_j in each other column. The lower table has nonnegative entries and diagonal b, so each π_j b_j is at most R_L(π). The inequality includes zero lower risks. Minimizing gives V_H ≤ (n−1)V_L. For D with zero diagonal and unit off-diagonal entries, L is the identity and H its complement. Both inequalities are equalities for the uniform distribution on any subset, and the full uniform distribution optimizes both games with values 1/n and 1−1/n. The identity example for the gain from randomization appears in [Mastin, Jaillet and Chin](https://arxiv.org/abs/1401.7043). Here the same pairwise summary also admits the complementary game.
+
+**Fixed-cost test.** Every policy is point identified if and only if each row H_h is dominated coordinatewise by a convex combination of L rows. Indeed, for each h, the largest difference between H_h π and R_L(π) equals min over probability vectors λ of max_j [H_hj−(λᵀL)_j] by the finite minimax theorem. Nonpositive values for all h are necessary and sufficient. This certificate concerns the observed costs only.
 
 ## Cost shifts and a test for point identification
 

@@ -29,9 +29,9 @@ def complete(d, slack=0.):
 
 def solve_rows(a):
     """Solve the zero-sum game whose rows are payoff coefficients."""
-    n = a.shape[1]
-    lp = linprog(np.r_[np.zeros(n), 1.], A_ub=np.c_[a, -np.ones(n)],
-                 b_ub=np.zeros(n), A_eq=[np.r_[np.ones(n), 0.]], b_eq=[1.],
+    m, n = a.shape
+    lp = linprog(np.r_[np.zeros(n), 1.], A_ub=np.c_[a, -np.ones(m)],
+                 b_ub=np.zeros(m), A_eq=[np.r_[np.ones(n), 0.]], b_eq=[1.],
                  bounds=[(0, None)]*n+[(None, None)], method="highs",
                  options={"dual_feasibility_tolerance": 1e-10,
                           "primal_feasibility_tolerance": 1e-10})
