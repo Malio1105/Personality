@@ -1,5 +1,7 @@
 # A bound when some utility differences reverse direction
 
+The half-drawdown result below is closely related to the classical [uniform isotonic regression result of Boyarshinov and Magdon-Ismail](https://cs.rpi.edu/~magdon/ps/tech/iso_tech.pdf). The best uniform error after a free vertical shift is half the range of the residual. Splitting the difference correction equally between the endpoints therefore gives the same minimax quantity in the increment norm. We use this fact to bound regret.
+
 The [exact theorem](THEORY.md) assumes each group has a monotone endpoint difference. This note gives a controlled approximation on any **finite ordered table**. Each group has two endpoints. Its interpolation weight is fixed across actions, can vary independently across groups, and is unknown during selection. Use equal group weights below.
 
 ## A symmetric correction
