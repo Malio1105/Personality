@@ -8,6 +8,7 @@
 
 |研究问题|主要发现|复现入口|
 |---|---|---|
+|[保留所有两两差值足够吗？](selection_audit/MULTIPLE.md)|两情景时足够。保留 k≥3 个情景时，即使两两最大差都没变，所选混合策略的完整风险也可能达到报告值的 k−1 倍。|[两阶段 LP](selection_audit/multiple.py)|
 |[改变各模型的部署成本后，只保留两个情景会漏报多少风险？](selection_audit/COMPRESSION.md)|最坏低估量恰好等于漏掉的最大两两效用差。给出取得该值的成本和代表情景选择算法。|[求解与证书](selection_audit/compression.py)|
 |[不知道该给两种偏好方向多少权重，怎么选模型？](selection_audit/THEORY.md)|在单调差条件下，只需两个情景即可求最优值，最多混合两个动作。|[求解器](selection_audit/regret.py)|
 |[最优值能否推广到实际选模？](selection_audit/ENVELOPE.md)|放宽效用增量限制后仍有理论保证。内部选模后，随机策略未稳定胜过确定性策略。|[风险核验](selection_audit/envelope.py)|

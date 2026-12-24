@@ -1,5 +1,7 @@
 # 交换历史能帮我们选对模型吗？
 
+[从两个情景到任意 k 个情景的尖锐界](MULTIPLE.md) · [最大损失的复核程序](multiple.py)。该界约束原策略在完整情景中的最坏遗憾，不能直接当成调整策略所能获得的收益。
+
 [成本变化下的风险低估恒等式](COMPRESSION.md) · [情景选择代码](compression.py) · [独立线性规划核验](test_compression.py)
 
 [两情景定理](THEORY.md) · [增量包络与选模结果](ENVELOPE.md) · [排他供体设计](EXCLUSION.md) · [列表排序的近似保证](REPAIR.md)
