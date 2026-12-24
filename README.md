@@ -8,6 +8,7 @@
 
 |研究问题|主要发现|复现入口|
 |---|---|---|
+|[只知道行动两两比较，能确定混合策略的风险吗？](selection_audit/IDENTIFICATION.md)|两张显式成本表同时给出所有策略的风险上下界。最优值区间很窄时，特定策略的风险区间仍可能很宽。|[识别区间](selection_audit/completion.py)|
 |[保留所有两两差值足够吗？](selection_audit/MULTIPLE.md)|两情景时足够。保留 k≥3 个情景时，即使两两最大差都没变，所选混合策略的完整风险也可能达到报告值的 k−1 倍。|[两阶段 LP](selection_audit/multiple.py)|
 |[改变各模型的部署成本后，只保留两个情景会漏报多少风险？](selection_audit/COMPRESSION.md)|最坏低估量恰好等于漏掉的最大两两效用差。给出取得该值的成本和代表情景选择算法。|[求解与证书](selection_audit/compression.py)|
 |[不知道该给两种偏好方向多少权重，怎么选模型？](selection_audit/THEORY.md)|在单调差条件下，只需两个情景即可求最优值，最多混合两个动作。|[求解器](selection_audit/regret.py)|
