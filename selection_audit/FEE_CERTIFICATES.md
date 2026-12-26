@@ -54,6 +54,16 @@ This is the unique inclusion-minimal set. To see it, subtract from every row of 
 
 If D_hi+D_ih=0, the two actions have a fixed cost difference. Collapse these equivalence classes. In the shifted distances each class has zero internal distances, and every interclass distance is positive. Strong connectivity within each class is necessary to recover zero paths. A directed cycle suffices in each class of size at least two. Store one representative of every required quotient pair. This gives a minimum-cardinality set even when the decoder has no class labels.
 
+## What does protection against future fees cost?
+
+Suppose the true table is a metric with one unordered diameter pair a,b, of length d, and every point lies between them, so D_aj+D_jb=d. The decoder is given just the selected directed entries. At the current, zero fees, the optimum is d/2 in every compatible completion of the full table. Uniform mixing on a,b gives the upper guarantee. The two endpoint rows of the lower game give the matching dual.
+
+For partial evidence the [lower game](PARTIAL.md) here has entries max(0,β_i−U_ji), where β_i is the largest observed incoming distance or zero. Every row sums to at most d in columns a,b. The inequality is strict for interior rows, since β_i<d. Only endpoint rows with their incoming diameter arc recorded can attain equality. Consequently any dual attaining d/2 must mix the two endpoint rows equally. Its constraint at j requires both path distances U_ja and U_jb to equal the true distances. Conversely, these paths and the two diameter arcs make the same dual and policy work. Interior points need distinct first steps toward the two endpoints. Direct arcs from each interior point to both endpoints suffice.
+
+So current fees require exactly 2n−2 records. Take the metric with d=2 and all other distinct distances one. Every unit arc is indivisible and both diameter arcs are maximal. Future validity requires n(n−1) records, a factor n/2, sharp in this class. The comparison uses the same record format in both cases.
+
+There is also a counting check. At each interior point retain a nonempty subset of eligible first steps toward each endpoint. These choices suffice because the distance to the corresponding endpoint decreases strictly. On a four-point line the two interior points each have one possible first step toward one endpoint and two toward the other. Keeping both diameter arcs leaves four optional arcs from the endpoints to the interior. Exactly 3×3×16=144 masks preserve the current optimum. For the four-point metric with all other distances one, only direct steps qualify. Six arcs are mandatory and six optional, giving 64 masks.
+
 ## Rounding changes the design
 
 Assume distinct classes and an identifying graph. Give each record tolerance ±ε. For h≠i, let p_hi be the fewest arcs on a retained shortest h→i path. Let q_hi be the minimum of 1+p_sh+p_it over recorded s→t satisfying D_st=D_sh+D_hi+D_it, with p_jj=0. Define K=max over h≠i of (p_hi+q_hi).
