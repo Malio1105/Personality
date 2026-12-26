@@ -1,5 +1,7 @@
 # 交换历史能帮我们选对模型吗？
 
+[费用变化下的最优风险区间与最少记录](FEE_CERTIFICATES.md) · [分离费用与保留集合](fee_identification.py) · [误差放大率](rounding.py)
+
 [不完整或带区间的比较图](PARTIAL.md) · [上下界及端点可达性](partial.py) · [独立线性规划与支持枚举](test_partial.py)
 
 [成对最大差下的风险识别区间](IDENTIFICATION.md) · [两端求解](completion.py) · [构造核验](test_completion.py) · [成本敏感性](test_width.py)

@@ -1,5 +1,7 @@
 # Personality · 如何衡量个性化排序中用户历史的价值
 
+[费用变化后需要保留哪些比较](selection_audit/FEE_CERTIFICATES.md) · [有理数检验程序](selection_audit/fee_identification.py) · [舍入误差的影响](selection_audit/rounding.py)
+
 [部分比较下的随机决策风险](selection_audit/PARTIAL.md) · [完整比较与可识别性](selection_audit/IDENTIFICATION.md) · [情景压缩保证](selection_audit/MULTIPLE.md)
 
 ## 近期进展 · 交换历史能帮我们选对模型吗？
