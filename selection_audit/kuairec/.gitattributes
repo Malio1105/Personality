@@ -1,0 +1,6 @@
+# Preserve exact hashes of the local freeze and scoring files.
+development.json -text
+protocol.md -text
+reproduce.py -text
+results.csv -text
+confirmation.json -text

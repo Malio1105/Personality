@@ -1,0 +1,587 @@
+{
+  "status": "development_frozen",
+  "dataset": "KuaiRec small_matrix",
+  "official": "https://kuairec.com/",
+  "zenodo": "https://zenodo.org/records/18164998",
+  "citation": "https://doi.org/10.1145/3511808.3557220",
+  "license_reviewed": true,
+  "license_notes": "Zenodo metadata reports CC BY 4.0. Author repository and identified Parquet mirror report CC BY-SA 4.0. Verify actual release before use. No raw data distributed.",
+  "expected_only": {
+    "users": 1411,
+    "videos": 3327,
+    "rows": 4676570,
+    "density_approx": 0.996
+  },
+  "failures": [
+    "Zenodo HEAD timeout",
+    "Zenodo API and archive DNS lookup failed after escalation"
+  ],
+  "test_opened": false,
+  "source": "https://huggingface.co/datasets/valeriol29/KuaiRec/resolve/dc658a7928af7eec258ab3ba12ee0280513db238/interactions_small/train/0000.parquet",
+  "mirror_license": "CC BY-SA 4.0",
+  "parquet_sha256": "700d13581f34d4c25573775beef9be43c1481eeb3b814a6a7839a198369dfb52",
+  "derived_by": "DuckDB CLI 1.4.3 extract.sql",
+  "synthetic": false,
+  "source_time_offset_seconds": 28800,
+  "missing_time_text_date_timestamp": 181992,
+  "data_sha256": "7e33fe10c478ab22f42622f72b50ccc5c527fae7830bed62761f45a78603e1ad",
+  "sha256": {
+    "protocol.md": "1ddd2b6789b42b6c6371926ba97b7de2fc5e4364d8a90d67826c13d62ac37447",
+    "reproduce.py": "a3d6ab6a0cbb3e5060d859b6072084114133a4213c28a0222a6fb5d086d6a4eb"
+  },
+  "users": 1411,
+  "videos": 3327,
+  "rows": 4676570,
+  "duplicate_keys": 0,
+  "density": 0.9962024941648523,
+  "timestamp_divisor": 1,
+  "excluded_undated": 181992,
+  "dated_rows": 4494578,
+  "utc_range": [
+    "2020-07-03 18:23:26.059999943+00:00",
+    "2020-09-05 15:57:23.683000088+00:00"
+  ],
+  "cutoff_utc": "2020-07-31 00:00:00+00:00",
+  "cutoff_seconds": 1596153600,
+  "allocated": {
+    "train": 705,
+    "bank": 141,
+    "validation": 282,
+    "test": 283
+  },
+  "eligible_videos": 959,
+  "candidate_pool": 64,
+  "pre_max_seconds": 1596067199.844,
+  "pre_events": 2020912,
+  "eligible_history": {
+    "train": 705,
+    "bank": 141,
+    "validation": 282,
+    "test": 283
+  },
+  "target_coverage": [
+    {
+      "video": 8594,
+      "train_pre": 193,
+      "validation_post": 195,
+      "test_post_metadata": 219
+    },
+    {
+      "video": 2517,
+      "train_pre": 191,
+      "validation_post": 183,
+      "test_post_metadata": 187
+    },
+    {
+      "video": 4045,
+      "train_pre": 228,
+      "validation_post": 183,
+      "test_post_metadata": 186
+    },
+    {
+      "video": 2458,
+      "train_pre": 210,
+      "validation_post": 180,
+      "test_post_metadata": 183
+    },
+    {
+      "video": 2502,
+      "train_pre": 196,
+      "validation_post": 177,
+      "test_post_metadata": 189
+    },
+    {
+      "video": 5731,
+      "train_pre": 213,
+      "validation_post": 177,
+      "test_post_metadata": 163
+    },
+    {
+      "video": 5742,
+      "train_pre": 210,
+      "validation_post": 175,
+      "test_post_metadata": 169
+    },
+    {
+      "video": 7225,
+      "train_pre": 175,
+      "validation_post": 178,
+      "test_post_metadata": 171
+    },
+    {
+      "video": 8605,
+      "train_pre": 189,
+      "validation_post": 175,
+      "test_post_metadata": 161
+    },
+    {
+      "video": 7246,
+      "train_pre": 218,
+      "validation_post": 174,
+      "test_post_metadata": 159
+    },
+    {
+      "video": 8536,
+      "train_pre": 177,
+      "validation_post": 173,
+      "test_post_metadata": 163
+    },
+    {
+      "video": 5741,
+      "train_pre": 189,
+      "validation_post": 171,
+      "test_post_metadata": 165
+    },
+    {
+      "video": 9872,
+      "train_pre": 184,
+      "validation_post": 171,
+      "test_post_metadata": 169
+    },
+    {
+      "video": 9830,
+      "train_pre": 283,
+      "validation_post": 169,
+      "test_post_metadata": 157
+    },
+    {
+      "video": 4145,
+      "train_pre": 168,
+      "validation_post": 194,
+      "test_post_metadata": 165
+    },
+    {
+      "video": 7252,
+      "train_pre": 168,
+      "validation_post": 197,
+      "test_post_metadata": 193
+    },
+    {
+      "video": 8630,
+      "train_pre": 195,
+      "validation_post": 168,
+      "test_post_metadata": 171
+    },
+    {
+      "video": 9931,
+      "train_pre": 168,
+      "validation_post": 174,
+      "test_post_metadata": 169
+    },
+    {
+      "video": 715,
+      "train_pre": 245,
+      "validation_post": 167,
+      "test_post_metadata": 168
+    },
+    {
+      "video": 4073,
+      "train_pre": 285,
+      "validation_post": 167,
+      "test_post_metadata": 143
+    },
+    {
+      "video": 4108,
+      "train_pre": 166,
+      "validation_post": 197,
+      "test_post_metadata": 182
+    },
+    {
+      "video": 2304,
+      "train_pre": 307,
+      "validation_post": 165,
+      "test_post_metadata": 137
+    },
+    {
+      "video": 2460,
+      "train_pre": 213,
+      "validation_post": 165,
+      "test_post_metadata": 158
+    },
+    {
+      "video": 7224,
+      "train_pre": 226,
+      "validation_post": 165,
+      "test_post_metadata": 169
+    },
+    {
+      "video": 767,
+      "train_pre": 275,
+      "validation_post": 164,
+      "test_post_metadata": 148
+    },
+    {
+      "video": 778,
+      "train_pre": 207,
+      "validation_post": 164,
+      "test_post_metadata": 133
+    },
+    {
+      "video": 2428,
+      "train_pre": 229,
+      "validation_post": 164,
+      "test_post_metadata": 146
+    },
+    {
+      "video": 2522,
+      "train_pre": 257,
+      "validation_post": 164,
+      "test_post_metadata": 152
+    },
+    {
+      "video": 5658,
+      "train_pre": 196,
+      "validation_post": 164,
+      "test_post_metadata": 164
+    },
+    {
+      "video": 7108,
+      "train_pre": 163,
+      "validation_post": 175,
+      "test_post_metadata": 173
+    },
+    {
+      "video": 7183,
+      "train_pre": 185,
+      "validation_post": 163,
+      "test_post_metadata": 155
+    },
+    {
+      "video": 5660,
+      "train_pre": 251,
+      "validation_post": 162,
+      "test_post_metadata": 156
+    },
+    {
+      "video": 7267,
+      "train_pre": 162,
+      "validation_post": 162,
+      "test_post_metadata": 154
+    },
+    {
+      "video": 668,
+      "train_pre": 225,
+      "validation_post": 161,
+      "test_post_metadata": 164
+    },
+    {
+      "video": 8609,
+      "train_pre": 257,
+      "validation_post": 161,
+      "test_post_metadata": 153
+    },
+    {
+      "video": 8627,
+      "train_pre": 224,
+      "validation_post": 161,
+      "test_post_metadata": 156
+    },
+    {
+      "video": 9882,
+      "train_pre": 240,
+      "validation_post": 161,
+      "test_post_metadata": 147
+    },
+    {
+      "video": 8658,
+      "train_pre": 213,
+      "validation_post": 160,
+      "test_post_metadata": 157
+    },
+    {
+      "video": 9884,
+      "train_pre": 206,
+      "validation_post": 160,
+      "test_post_metadata": 178
+    },
+    {
+      "video": 3972,
+      "train_pre": 273,
+      "validation_post": 159,
+      "test_post_metadata": 140
+    },
+    {
+      "video": 5735,
+      "train_pre": 234,
+      "validation_post": 159,
+      "test_post_metadata": 159
+    },
+    {
+      "video": 7190,
+      "train_pre": 242,
+      "validation_post": 159,
+      "test_post_metadata": 148
+    },
+    {
+      "video": 7215,
+      "train_pre": 219,
+      "validation_post": 159,
+      "test_post_metadata": 134
+    },
+    {
+      "video": 7251,
+      "train_pre": 210,
+      "validation_post": 159,
+      "test_post_metadata": 168
+    },
+    {
+      "video": 8600,
+      "train_pre": 297,
+      "validation_post": 159,
+      "test_post_metadata": 143
+    },
+    {
+      "video": 667,
+      "train_pre": 172,
+      "validation_post": 158,
+      "test_post_metadata": 148
+    },
+    {
+      "video": 9868,
+      "train_pre": 203,
+      "validation_post": 158,
+      "test_post_metadata": 162
+    },
+    {
+      "video": 789,
+      "train_pre": 156,
+      "validation_post": 183,
+      "test_post_metadata": 167
+    },
+    {
+      "video": 2492,
+      "train_pre": 236,
+      "validation_post": 156,
+      "test_post_metadata": 150
+    },
+    {
+      "video": 4122,
+      "train_pre": 156,
+      "validation_post": 204,
+      "test_post_metadata": 209
+    },
+    {
+      "video": 8670,
+      "train_pre": 156,
+      "validation_post": 182,
+      "test_post_metadata": 173
+    },
+    {
+      "video": 2547,
+      "train_pre": 176,
+      "validation_post": 155,
+      "test_post_metadata": 158
+    },
+    {
+      "video": 7235,
+      "train_pre": 155,
+      "validation_post": 163,
+      "test_post_metadata": 167
+    },
+    {
+      "video": 630,
+      "train_pre": 228,
+      "validation_post": 154,
+      "test_post_metadata": 165
+    },
+    {
+      "video": 2476,
+      "train_pre": 275,
+      "validation_post": 154,
+      "test_post_metadata": 151
+    },
+    {
+      "video": 5765,
+      "train_pre": 193,
+      "validation_post": 154,
+      "test_post_metadata": 127
+    },
+    {
+      "video": 9970,
+      "train_pre": 187,
+      "validation_post": 154,
+      "test_post_metadata": 137
+    },
+    {
+      "video": 9900,
+      "train_pre": 303,
+      "validation_post": 153,
+      "test_post_metadata": 116
+    },
+    {
+      "video": 2387,
+      "train_pre": 155,
+      "validation_post": 152,
+      "test_post_metadata": 166
+    },
+    {
+      "video": 4109,
+      "train_pre": 152,
+      "validation_post": 201,
+      "test_post_metadata": 207
+    },
+    {
+      "video": 7233,
+      "train_pre": 152,
+      "validation_post": 175,
+      "test_post_metadata": 150
+    },
+    {
+      "video": 4061,
+      "train_pre": 244,
+      "validation_post": 151,
+      "test_post_metadata": 146
+    },
+    {
+      "video": 5768,
+      "train_pre": 170,
+      "validation_post": 151,
+      "test_post_metadata": 158
+    },
+    {
+      "video": 8514,
+      "train_pre": 201,
+      "validation_post": 151,
+      "test_post_metadata": 133
+    }
+  ],
+  "qualified_pairs": 1820,
+  "frozen_pairs": 64,
+  "validation": {
+    "users": 282,
+    "valid_answers": 7829,
+    "per_pair_counts": [
+      151,
+      148,
+      148,
+      147,
+      144,
+      143,
+      143,
+      139,
+      139,
+      138,
+      136,
+      134,
+      134,
+      132,
+      130,
+      129,
+      128,
+      128,
+      126,
+      125,
+      124,
+      123,
+      123,
+      123,
+      123,
+      123,
+      122,
+      120,
+      120,
+      120,
+      119,
+      118,
+      118,
+      118,
+      118,
+      118,
+      118,
+      117,
+      117,
+      116,
+      116,
+      116,
+      115,
+      114,
+      114,
+      114,
+      113,
+      113,
+      112,
+      112,
+      112,
+      112,
+      112,
+      111,
+      111,
+      111,
+      111,
+      111,
+      111,
+      110,
+      110,
+      110,
+      109,
+      109
+    ],
+    "positive_counts": [
+      90,
+      59,
+      102,
+      22,
+      100,
+      20,
+      122,
+      117,
+      29,
+      55,
+      36,
+      51,
+      95,
+      102,
+      124,
+      104,
+      9,
+      100,
+      42,
+      26,
+      98,
+      80,
+      45,
+      107,
+      90,
+      11,
+      64,
+      9,
+      103,
+      52,
+      90,
+      49,
+      15,
+      8,
+      81,
+      43,
+      62,
+      109,
+      97,
+      89,
+      31,
+      94,
+      97,
+      100,
+      81,
+      99,
+      70,
+      6,
+      73,
+      38,
+      90,
+      11,
+      73,
+      6,
+      95,
+      18,
+      6,
+      100,
+      95,
+      94,
+      17,
+      12,
+      90,
+      15
+    ],
+    "missing_direction": false
+  }
+}
